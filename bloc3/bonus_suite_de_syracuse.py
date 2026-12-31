@@ -1,9 +1,13 @@
-h = int(input("Hauteur :")) 
+
 i=1
+p=1
+h = int(input("Hauteur :")) 
 while i<=h:
-    i=+2
-    res = ",*," * i
-    print(res)
+    texte = "*"*p
+    print(texte.center(h*5))
+    p+=2
+    i+=1
+    
 
 
 
